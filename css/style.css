@@ -1,4 +1,10 @@
-
+/*Transformando o arquivo de fonte em variáveis CSS*/
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
+    font-style: normal;
+    font-display: swap;
+}
 :root{
     /* variáveis de cores de fundo*/
     --background-primary-color: #ffffff;
@@ -13,6 +19,11 @@
     --text-primary-color: #222222;
     --text-secondary-color: #FFFFFF;
 
+    /*variáveis de tamanho/peso da fonte*/
+    --tittle-weight: 700;
+    --text-weight: 400;
+    --menu-text-weight: 500;
+
 }
 
 /*CSS RESET*/
@@ -21,4 +32,6 @@ body,img, h1, p, fieldset, legend, label, input, textarea, select, button {
     padding: 0;
     box-sizing: border-box;
 }
+
+
 
