@@ -1,19 +1,24 @@
-header{
-    width: 100%;
-    height: 138px;
-    background-color: var(--background-tertiary-color);
+header {
+  background-color: var(--background-tertiary-color);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 38px 48px;
 }
 
-
-.logo{
-    display: inline-block;
-    width: 68px;
-    height: 64px;
-    margin: 37px 0 0 48px;
-
+.logo {
+  display: inline-block;
+  width: 68px;
+  height: 64px;
 }
 
-.menu{
-    width: 32px;
-    height: 32px;
+.menu {
+  margin-top: 24px;
+  width: 32px;
+  height: 32px;
+}
+
+nav {
+  display: none; /*vai "esconder" os itens do menu */
 }
