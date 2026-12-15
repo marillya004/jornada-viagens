@@ -19,6 +19,10 @@ header {
   height: 32px;
 }
 
+input[type="checkbox"]:checked ~ nav {
+  display: block; /*vai "exibir" os itens do menu */
+}
+
 nav {
   display: none; /*vai "esconder" os itens do menu */
 }
