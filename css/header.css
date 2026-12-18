@@ -19,6 +19,13 @@ header {
   width: 32px;
   height: 32px;
 }
+.img-mobile{
+  display: block;
+}
+
+.img-desktop{
+  display: none;
+}
 
 input[type="checkbox"]:checked ~ nav {
   display: block; /*vai "exibir" os itens do menu */
@@ -84,4 +91,27 @@ nav {
   .list-links li {
     margin: 0; /* tira o margin vertical de 16px do mobile */
   }
+}
+
+@media screen and (min-width: 1024px){
+  header{
+    padding: 38px 120px;
+  }
+  .logo{
+    width: 260px;
+    height: 64px;
+  }
+
+  .img-mobile{
+    display: none;
+  }
+
+  .img-desktop{
+    display: block;
+  }
+
+  .navigation-menu a:hover{
+   color: var(--text-tertiary-color);
+  }
+  
 }
