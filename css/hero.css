@@ -1,0 +1,27 @@
+.hero-img{
+    height: 400px;
+    width: 100%;
+    background-image: url("../img/hero-mobile.jpg");
+    background-repeat: no-repeat;
+    background-size: cover; /*vai ocupar todo o espaço disponível */
+}
+
+@media (min-width: 768px){
+    .hero-img{
+    height: 620px;
+    width: 100%;
+    background-image: url("../img/hero-tablet.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    }
+}
+
+@media (min-width: 1024px){
+    .hero-img{
+    height: 620px;
+    width: 100%;
+    background-image: url("../img/hero-desktop.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    }
+}
