@@ -6,6 +6,17 @@
     background-size: cover; /*vai ocupar todo o espaço disponível */
 }
 
+.hero h2{
+    font-family: var(--font-family);
+    font-weight: var(--text-weight);
+    font-size: 20px;
+    text-align: center;
+    line-height: 1.5;
+    color: var(--text-primary-color);
+    padding: 88px 24px;
+    margin: 0px;
+}
+
 @media (min-width: 768px){
     .hero-img{
     height: 620px;
@@ -14,6 +25,12 @@
     background-repeat: no-repeat;
     background-size: cover;
     }
+
+    .hero h2{
+    font-size: 32px;
+    line-height: 1.5;
+    padding: 88px 60px;
+}
 }
 
 @media (min-width: 1024px){
@@ -24,4 +41,12 @@
     background-repeat: no-repeat;
     background-size: cover;
     }
+
+    .hero h2{
+    font-size: 32px;
+    line-height: 1.5;
+    padding: 104px 120px;
+    
 }
+}
+
