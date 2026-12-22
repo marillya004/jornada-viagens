@@ -1,3 +1,4 @@
 /*Importanto o CSS dos outros arquivos*/
 @import url(global.css);
 @import url(header.css);
+@import url(hero.css);
