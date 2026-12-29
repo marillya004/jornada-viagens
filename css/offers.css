@@ -1,3 +1,9 @@
+.offer-cards{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
 .card{
     color: var(--text-secondary-color);
     font-family: var(--font-family);
@@ -33,6 +39,30 @@
     font-size: 32px;
     margin-top: 24px;
     display:inline-block;
+}
+
+.card.japao{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/bg-card-japao.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.card.san-andreas{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/bg-card-san-andreas.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.card.paraiba{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/bg-card-paraiba.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.card.manaus{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/bg-card-manaus.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 @media screen and (min-width: 1024px) {
