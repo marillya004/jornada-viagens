@@ -64,6 +64,19 @@ body{
   margin: 16px auto 32px;
 }
 
+.button{
+  width: 280px;
+  height: 64px;
+  display: inline-block;
+  background-color: var(--button-secondary-color);
+  font-size: 20px;
+  font-weight: var(--title-weight);
+  text-decoration: none;
+  line-height: 64px; /*Alinha o link ao centro do butão*/
+  color: var(--text-secondary-color);
+  border-radius: 8px;
+}
+
 @media screen and (min-width: 768px) {
   .section-title h2 {
     font-size: 32px;
@@ -74,4 +87,13 @@ body{
   .section-title h2 {
     font-size: 32px;
   }
+
+  .button{
+    width: 280px;
+    height: 64px;
+  }
+
+  .button:hover{
+  background-color: var(--button-primary-color);
+}
 }
