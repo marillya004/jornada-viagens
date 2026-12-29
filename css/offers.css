@@ -13,7 +13,6 @@
     padding: 24px 16px;
     border-radius: 16px;
     text-align: center;
-    background-color: black;
 }
 .card header{
     display: block;
@@ -65,6 +64,23 @@
     background-repeat: no-repeat;
 }
 
+@media screen and (min-width: 768px) {
+    .offer-cards {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
+
+@media screen and (min-width: 984px) {
+    .card{
+        width: 330px;
+        height: 320px;
+    }
+
+}
+
 @media screen and (min-width: 1024px) {
     .card{
         width: 588px;
@@ -77,5 +93,11 @@
 
     .card header span{
         font-size: 40px;
+    }
+
+    .offer-cards {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 }
