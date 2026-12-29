@@ -45,4 +45,55 @@ button {
 
 body{
   --font-family: "Montserrat", sans-serif;
+  color: var(--text-primary-color);
+}
+
+.section-title h2 {
+  font-family: var(--font-family);
+  font-size: 28px;
+  font-weight: var(--tittle-weight);
+  text-align: center;
+  margin: 0;
+}
+
+.section-title hr {
+  width: 180px;
+  height: 4px;
+  background-color: var(--text-tertiary-color);
+  border: none;
+  margin: 16px auto 32px;
+}
+
+.button{
+  width: 280px;
+  height: 64px;
+  display: inline-block;
+  background-color: var(--button-secondary-color);
+  font-size: 20px;
+  font-weight: var(--title-weight);
+  text-decoration: none;
+  line-height: 64px; /*Alinha o link ao centro do butão*/
+  color: var(--text-secondary-color);
+  border-radius: 8px;
+}
+
+@media screen and (min-width: 768px) {
+  .section-title h2 {
+    font-size: 32px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .section-title h2 {
+    font-size: 32px;
+  }
+
+  .button{
+    width: 280px;
+    height: 64px;
+  }
+
+  .button:hover{
+  background-color: var(--button-primary-color);
+}
 }
